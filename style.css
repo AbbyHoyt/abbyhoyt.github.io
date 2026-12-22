@@ -368,6 +368,15 @@ a:hover {
     box-sizing: border-box;
 }
 
+.projectImage video {
+    width: 100%;
+    height: auto;
+    margin-left: 10px;
+    border-radius: 5px;
+    float: right;
+    box-sizing: border-box;
+}
+
 /*Style Project Info Subsections*/
 .projectInfo {
     width: 85%;
