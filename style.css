@@ -440,6 +440,17 @@ a:hover {
         display: block;
         float: none;
     }
+
+    .projectImage video {
+        height: 125px;
+        width: auto;
+        margin: 20px;
+        margin-bottom: 0px;
+        margin-right: auto;
+        margin-left: auto;
+        display: block;
+        float: none;
+    }
 }
 
 /*Style Project Languages and Tools*/
